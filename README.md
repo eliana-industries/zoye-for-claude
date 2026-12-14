@@ -22,6 +22,20 @@ It works in Claude (web, desktop and mobile), Cowork and Claude Code.
 
 You need a Zoye account on the Scale plan or above. Create one at https://www.zoye.io.
 
+## Notices
+
+### Another AI model writes some answers
+
+The `zoye_ask` tool ("Ask Zoye") passes your request to Zoye's own AI assistant. That assistant is a different AI model from Claude: it writes the answer, and Claude hands it to you. It is run by Zoye (ManyTours Kft., Hungary) on the Microsoft Azure OpenAI Service (GPT model family), inside Zoye's own Azure account. The meeting summaries, decisions and action items that Claude reads from Zoye are written by the same Zoye AI.
+
+### Meetings are recorded only by a visible notetaker, so people are told
+
+Meeting notes and transcripts in Zoye come from Zoye's meeting notetaker. It records a Zoom, Google Meet or Microsoft Teams meeting only when a Zoye user sends it there, or has turned on automatic joining for their own calendar meetings (off by default).
+
+The other people in the meeting are told by the notetaker itself: it joins as a participant named "Zoye AI Notetaker", in the participant list for as long as it records. The host can decline to admit it or remove it at any time. It never joins hidden or under another name. The Zoye user who brings the notetaker must also tell the participants and get their consent where the law asks for it.
+
+Through this plugin Claude reads the notes and transcripts already stored in your Zoye account. If you ask Claude to send the notetaker to a meeting, Zoye shows you a confirmation first, and the notetaker joins in the same visible way.
+
 ## Data and safety
 
 - The plugin contains no code: only skills (text) and the address of Zoye's connector. It runs no hooks, no local server and no scripts.
