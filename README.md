@@ -34,13 +34,13 @@ Meeting notes and transcripts in Zoye come from Zoye's meeting notetaker. It rec
 
 The other people in the meeting are told by the notetaker itself: it joins as a participant named "Zoye AI Notetaker", in the participant list for as long as it records. The host can decline to admit it or remove it at any time. It never joins hidden or under another name. The Zoye user who brings the notetaker must also tell the participants and get their consent where the law asks for it.
 
-Through this plugin Claude reads the notes and transcripts already stored in your Zoye account. If you ask Claude to send the notetaker to a meeting, Zoye shows you a confirmation first, and the notetaker joins in the same visible way.
+Through this plugin Claude reads the notes and transcripts already stored in your Zoye account. If you ask Claude to send the notetaker to a meeting, Zoye first returns a preview of the request, and the notetaker joins in the same visible way.
 
 ## Data and safety
 
 - The plugin contains no code: only skills (text) and the address of Zoye's connector. It runs no hooks, no local server and no scripts.
 - Data moves only between Claude and Zoye's API at `api.zoye.io`, over HTTPS, under the sign-in you approved. Zoye's privacy policy: https://www.zoye.io/privacy
-- Anything that deletes, sends, spends or changes access first shows you a preview and runs only after you approve it.
+- Anything that deletes, sends, spends or changes access first returns a preview and changes nothing. It runs only when Claude repeats the request with that preview's one-time code. Your Claude permission settings decide when Claude asks you first.
 - You can revoke Claude's access at any time in Zoye.
 
 ## Support
